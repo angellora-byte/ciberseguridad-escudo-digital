@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Una guía sencilla para proteger tu información y tus dispositivos en internet.">
+  <title>Ciberseguridad: un escudo en el mundo digital</title>
+  <style>
+    :root { color-scheme: light; --navy:#102747; --blue:#1769aa; --cyan:#c9eff3; --ink:#24354b; --muted:#61738a; --paper:#fff; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:#edf7fb; line-height:1.7; }
+    a { color:#075c9c; }
+    .hero { min-height:440px; padding:24px max(24px,calc((100% - 1080px)/2)) 64px; color:white; background:radial-gradient(circle at 78% 30%,#3bb7c8 0,transparent 25%),linear-gradient(125deg,#102747 0%,#155b91 62%,#16879a 100%); position:relative; overflow:hidden; }
+    .top { display:flex; justify-content:space-between; align-items:center; gap:24px; }
+    .brand { font-weight:800; letter-spacing:.04em; }
+    nav { display:flex; gap:20px; flex-wrap:wrap; }
+    nav a { color:#e6faff; text-decoration:none; font-size:.95rem; }
+    nav a:hover { text-decoration:underline; }
+    .intro { max-width:690px; padding-top:74px; position:relative; z-index:1; }
+    .eyebrow { color:#b8f4f0; text-transform:uppercase; letter-spacing:.16em; font-weight:700; font-size:.8rem; }
+    h1 { font-size:clamp(2.4rem,6vw,4.8rem); line-height:1.05; margin:12px 0 18px; }
+    .intro p { max-width:620px; font-size:1.15rem; color:#e2f3fb; }
+    .shield { position:absolute; right:9%; top:150px; width:210px; height:240px; opacity:.24; border:12px solid #d9ffff; border-radius:48% 48% 48% 48% / 20% 20% 70% 70%; transform:rotate(0deg); }
+    .shield:after { content:"✓"; position:absolute; inset:0; display:grid; place-items:center; font-size:110px; font-weight:900; color:#d9ffff; }
+    main { max-width:1080px; margin:-28px auto 0; padding:0 22px 60px; position:relative; }
+    section { scroll-margin-top:24px; }
+    .card { background:var(--paper); border:1px solid #deebf1; border-radius:20px; padding:30px; margin:22px 0; box-shadow:0 12px 35px #173d5810; }
+    h2 { color:var(--navy); font-size:1.8rem; margin:0 0 12px; line-height:1.25; }
+    h3 { color:var(--navy); margin:0 0 8px; }
+    p { margin:0 0 14px; }
+    .lead { color:var(--muted); font-size:1.05rem; }
+    .pillars,.threats,.tips { display:grid; gap:16px; margin-top:20px; }
+    .pillars { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .threats { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .tips { grid-template-columns:repeat(5,minmax(0,1fr)); }
+    .tile { background:#f3f9fc; border:1px solid #dfedf3; border-radius:15px; padding:20px; }
+    .icon { font-size:1.6rem; display:block; margin-bottom:8px; }
+    .example { color:var(--muted); font-size:.94rem; margin:0; }
+    .number { color:var(--blue); font-weight:800; font-size:.85rem; }
+    .callout { background:#e4f5f5; border-left:5px solid #24a5aa; padding:18px 20px; border-radius:0 12px 12px 0; }
+    footer { background:#102747; color:#dceaf5; text-align:center; padding:28px 20px; }
+    footer p { margin:0; }
+    @media(max-width:760px) { .top { align-items:flex-start; flex-direction:column; gap:12px; } nav { gap:12px; } .intro { padding-top:52px; } .shield { right:-35px; top:190px; transform:scale(.7); } .pillars,.threats { grid-template-columns:1fr; } .tips { grid-template-columns:repeat(2,minmax(0,1fr)); } .card { padding:23px; } }
+    @media(max-width:420px) { .tips { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <div class="top">
+      <div class="brand">🛡️ MUNDO DIGITAL SEGURO</div>
+      <nav aria-label="Navegación principal">
+        <a href="#concepto">¿Qué es?</a><a href="#pilares">Pilares</a><a href="#amenazas">Amenazas</a><a href="#consejos">Consejos</a>
+      </nav>
+    </div>
+    <div class="intro">
+      <div class="eyebrow">Aprende a protegerte en internet</div>
+      <h1>Ciberseguridad: un escudo en el mundo digital</h1>
+      <p>Conoce los riesgos más comunes y descubre hábitos sencillos para cuidar tu información, tus cuentas y tus dispositivos.</p>
+    </div>
+    <div class="shield" aria-hidden="true"></div>
+  </header>
+  <main>
+    <section class="card" id="concepto">
+      <h2>¿A qué llamamos ciberseguridad?</h2>
+      <p>La ciberseguridad reúne medidas, herramientas y prácticas destinadas a proteger los dispositivos electrónicos, los sistemas informáticos, las redes y los datos personales frente a las amenazas digitales.</p>
+      <p>Su meta es impedir que personas no autorizadas accedan a nuestra información, roben datos, cometan fraudes o provoquen daños en nuestros equipos. Protege, por ejemplo, nuestras contraseñas, fotografías, documentos, cuentas bancarias, correos y perfiles en redes sociales.</p>
+      <div class="callout"><strong>En pocas palabras:</strong> nos ayuda a conservar la información a salvo, cuidar nuestra privacidad y usar la tecnología con más confianza.</div>
+    </section>
+    <section class="card" id="pilares">
+      <h2>Los tres pilares de la ciberseguridad</h2>
+      <p class="lead">Se conocen como la tríada CIA: confidencialidad, integridad y disponibilidad.</p>
+      <div class="pillars">
+        <article class="tile"><span class="icon">🔒</span><h3>Confidencialidad</h3><p>La información solo debe estar al alcance de las personas autorizadas.</p><p class="example"><strong>Ejemplo:</strong> proteger una cuenta bancaria con una contraseña para que solo su dueño pueda entrar.</p></article>
+        <article class="tile"><span class="icon">✅</span><h3>Integridad</h3><p>Los datos deben mantenerse correctos, completos y libres de cambios no autorizados.</p><p class="example"><strong>Ejemplo:</strong> impedir que alguien altere las calificaciones de un estudiante sin permiso.</p></article>
+        <article class="tile"><span class="icon">⏱️</span><h3>Disponibilidad</h3><p>La información y los sistemas deben estar accesibles cuando los necesita una persona autorizada.</p><p class="example"><strong>Ejemplo:</strong> poder entrar a la plataforma universitaria para entregar una tarea a tiempo.</p></article>
+      </div>
+    </section>
+    <section class="card" id="amenazas">
+      <h2>Amenazas digitales que debemos reconocer</h2>
+      <p class="lead">Identificar las señales de alerta es el primer paso para evitar engaños y daños.</p>
+      <div class="threats">
+        <article class="tile"><span class="icon">🎣</span><h3>Phishing</h3><p>Mensajes, correos o páginas falsas que intentan engañarnos para que revelemos contraseñas o datos personales.</p></article>
+        <article class="tile"><span class="icon">🦠</span><h3>Malware</h3><p>Software malicioso, como virus o programas espía, que puede dañar el dispositivo o robar información.</p></article>
+        <article class="tile"><span class="icon">🔐</span><h3>Ransomware</h3><p>Un tipo de malware que bloquea o cifra archivos y exige dinero para intentar devolver el acceso.</p></article>
+        <article class="tile"><span class="icon">🗝️</span><h3>Robo de contraseñas</h3><p>Ocurre cuando alguien obtiene nuestras claves mediante engaños, filtraciones o contraseñas fáciles de adivinar.</p></article>
+      </div>
+    </section>
+    <section class="card" id="consejos">
+      <h2>Consejos para navegar con más seguridad</h2>
+      <div class="tips">
+        <article class="tile"><span class="number">01</span><h3>Usa claves seguras</h3><p>Combina varias palabras y caracteres; crea una contraseña distinta para cada cuenta.</p></article>
+        <article class="tile"><span class="number">02</span><h3>Activa dos factores</h3><p>Añade una segunda verificación para dificultar el acceso no autorizado.</p></article>
+        <article class="tile"><span class="number">03</span><h3>Revisa los enlaces</h3><p>No abras enlaces ni archivos inesperados. Confirma quién envió el mensaje.</p></article>
+        <article class="tile"><span class="number">04</span><h3>Actualiza tus equipos</h3><p>Instala las actualizaciones del sistema y las aplicaciones.</p></article>
+        <article class="tile"><span class="number">05</span><h3>Haz copias de seguridad</h3><p>Guarda copias de tus archivos importantes en un lugar seguro.</p></article>
+      </div>
+    </section>
+    <section class="card" id="importancia">
+      <h2>¿Por qué es importante para quien usa internet?</h2>
+      <p>Usamos internet para estudiar, trabajar, comunicarnos, comprar, usar redes sociales y hacer trámites bancarios. Al compartir información o conectarnos a redes públicas, podemos quedar expuestos al robo de datos, los fraudes o la suplantación de identidad.</p>
+      <p>Adoptar hábitos saludables reduce esos riesgos y ayuda a proteger nuestra privacidad, identidad y recursos económicos. Toda persona que navega por internet puede aprender a cuidarse y actuar con responsabilidad.</p>
+    </section>
+    <section class="card" id="conclusion">
+      <h2>Conclusión</h2>
+      <p>La ciberseguridad protege nuestros equipos, nuestra información y nuestra vida digital. La confidencialidad, la integridad y la disponibilidad ayudan a que los datos estén protegidos, sean correctos y lleguen a quienes tienen autorización. Con medidas sencillas podemos prevenir riesgos y disfrutar de la tecnología con mayor tranquilidad.</p>
+    </section>
+  </main>
+  <footer><p>🛡️ Cuidar nuestra información es una responsabilidad de todos.</p></footer>
+</body>
+</html>
